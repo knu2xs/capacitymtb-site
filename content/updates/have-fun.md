@@ -2,7 +2,7 @@
 date = '2026-12-11T12:18:00-07:00'
 draft = false
 title = "Have Fun: Finding Joy in the Hard Things"
-authors = ["Joel-McCune"]
+authors = ["joel-mccune"]
 +++
 
 # Have Fun: Finding Joy in the Hard Things

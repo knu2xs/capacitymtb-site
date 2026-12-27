@@ -2,6 +2,14 @@
 
 This site uses Hugo with the Blowfish theme.
 
+## Post authors
+
+Set `authors = ["joel-mccune"]` in a post's TOML front matter to display Joel's
+author byline. Each author ID must match the filename in `data/authors/`,
+including capitalization. In the author data, `image` is an asset path and
+`profile` is the Hugo content path of the person's profile. If `profile` is
+omitted, the theme's author archive link is used instead.
+
 ## Profile card photos
 
 Set `photo_position` in a person's front matter to `top`, `center` (or `middle`),
